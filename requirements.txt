@@ -1,0 +1,25 @@
+# Core LangChain - 2026 Production Stable
+langchain==1.2.7
+langchain-core==1.2.7
+
+# Community Package (Corrected Version)
+langchain-community==0.4.1
+
+# Official Partner Integrations
+langchain-openai==1.1.7
+langchain-anthropic>=1.0.0
+langchain-google-genai==4.2.0
+
+# Critical Dependencies
+google-genai>=1.0.0
+openai>=1.60.0
+anthropic>=0.45.0
+python-dotenv==1.0.1
+
+# Machine Learning & Utils
+numpy>=2.1.0
+scikit-learn>=1.6.0
+transformers>=4.50.0
+torch>=2.5.0
+
+langchain-huggingface

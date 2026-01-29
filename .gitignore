@@ -1,0 +1,84 @@
+# =========================
+# Environment & secrets
+# =========================
+.env
+.env.*
+*.key
+*.pem
+
+# =========================
+# Python cache
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+
+# =========================
+# Virtual environments
+# =========================
+venv/
+.venv/
+env/
+.conda/
+.python-version
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# Logs & temp
+# =========================
+*.log
+logs/
+tmp/
+temp/
+
+# =========================
+# Model artifacts
+# =========================
+*.bin
+*.pt
+*.ckpt
+*.onnx
+*.gguf
+*.safetensors
+models/
+
+# =========================
+# Vector stores
+# =========================
+chroma/
+faiss/
+qdrant/
+weaviate/
+
+# =========================
+# OS junk
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# IDE
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+
+.env
+venv/
+.venv/
+__pycache__/
+chroma/
+models/
+*.gguf
+*.bin
+*.safetensors
